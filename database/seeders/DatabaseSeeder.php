@@ -242,5 +242,7 @@ Staff: triage notes and appointments."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
